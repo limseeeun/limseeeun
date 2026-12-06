@@ -1,98 +1,112 @@
-# 안녕하세요, 웹 애플리케이션 개발자 임세은입니다 👋
+<div align="center">
 
-프론트엔드와 백엔드를 함께 이해하며,  
-사용자에게 실제로 필요한 웹 서비스를 만드는 개발자입니다.
+# 임세은 · Web Application Developer
 
-## Main Projects
+**기획부터 배포까지, 실제로 쓰이는 웹 서비스를 끝까지 만드는 풀스택 개발자**
 
-### 🐥 DuckTack
+[![Email](https://img.shields.io/badge/Email-seeunlim29%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:seeunlim29@gmail.com)
+[![Blog](https://img.shields.io/badge/Blog-imsen.tistory.com-000000?style=flat-square&logo=tistory&logoColor=white)](https://imsen.tistory.com/)
 
-AI 기반 주거 하자 진단 및 전문가 연계 서비스
+</div>
 
-- **개발 기간:** 2026.01 ~ 진행 중
-- **담당 역할:** 팀장, 백엔드 및 관리자·제휴업체 웹 개발
-- **주요 구현:** AI 하자 진단, 전문가 예약·수리 상태 관리, 업체 승인, 리뷰 관리, PDF 진단 리포트 생성
-- **기술 스택:** `Spring Boot` `React` `React Native` `Flask` `PostgreSQL` `Docker` `YOLOv8` `SAM`
-- **Repository:** [DDuckTTack/DuckTack](https://github.com/DDuckTTack/DuckTack)
+## About Me
 
----
-
-### 🤖 경기대학교 Multi-LLM Workspace
-
-학생과 관리자가 여러 LLM을 안전하게 이용하고 사용량과 비용을 관리할 수 있는 연구·학습용 AI 플랫폼
-
-- **주요 구현:** GPT·Gemini 선택형 스트리밍 채팅, 대화 저장·검색·요약, 문서 첨부, 웹 검색 기반 답변
-- **관리 기능:** 사용자·공급자·API 키별 토큰 및 비용 한도, 사용량 정산, 학생용 OpenAI 호환 API 키 발급
-- **보안·안정성:** Argon2 비밀번호, HttpOnly 세션, CSRF 검사, Redis 기반 요청 제한 및 공급자 키 순환
-- **기술 스택:** `Next.js` `TypeScript` `FastAPI` `Python` `PostgreSQL` `Redis` `Docker`
-- **Repository:** Private
-
----
-
-### 🩺 토닥 (Todak)
-
-환자·보호자·의료진을 연결해 증상과 복약, 건강 기록을 함께 관리하는 헬스케어 서비스
-
-- **주요 구현:** 환자·보호자 연결, 일일 증상 평가, 건강 기록, 복약 일정·이력, 의료진용 환자 조회 및 질문 답변
-- **데이터 연동:** 건강보험심사평가원 데이터를 활용한 약 4만 개 의료기관 검색과 진료과 조회
-- **AI 활용:** 환자 질문에 대한 AI 답변 초안을 생성하고 의료진이 검토·수정·승인하는 흐름 구성
-- **기술 스택:** `Spring Boot` `Java` `React` `React Native` `PostgreSQL` `pgvector` `Docker`
-- **Repository:** Private
-
----
-
-### 📈 Auto Trading Platform
-
-실시간 시세와 보조지표를 활용한 교육용 가상투자·자동매매 플랫폼
-
-- **담당 역할:** 초보자 자동매매 및 가상계좌의 종목·시세 데이터 파이프라인 개선
-- **주요 구현:** 금융위원회 API 기반 코스피·코스닥 종목 조회, 한국투자 과거 분봉 재생, Redis 토큰·캐시 관리
-- **문제 해결:** 가상투자 기능의 키움 API 의존성을 제거하고, API 장애 시 Redis 캐시와 기본 종목으로 전환되는 구조 구성
-- **검증:** 코스피·코스닥 2,771개 종목 조회, 백엔드 테스트 139개 및 Python 린트 통과
-- **기술 스택:** `Spring Boot` `FastAPI` `React` `PostgreSQL` `Redis` `Kafka` `Docker`
-- **Repository:** [trading-platform-team/auto-trading-platform](https://github.com/trading-platform-team/auto-trading-platform)
-
----
-
-### 🎪 Festory
-
-대학 축제의 공지와 주점·부스 홍보, 예약, QR 주문 및 현장 운영을 연결한 축제 통합 플랫폼
-
-- **담당 역할:** 예약과 역할별 운영 흐름을 중심으로 프론트엔드 화면 및 사용성 개선
-- **주요 구현:** 사용자·주점 운영자·총학생회·관리자 대시보드, 운영 타이머, 권한별 화면 이동
-- **운영 흐름:** 주점 탐색 → 예약 → 대기·호출 → 테이블 배정 → QR 주문 → 조리·서빙 → 정산
-- **협업:** Git 브랜치와 Pull Request 기반 기능 통합, 웹 빌드 및 Android 실기기 검증
-- **기술 스택:** `React` `Spring Boot` `PostgreSQL` `Docker` `Flyway` `Android`
-- **Repository:** Private
-
----
-
-### 💬 여운 (YEOUN)
-
-카카오톡 대화 기록에서 특정 인물의 말투와 표현을 분석해 AI 대화를 제공하는 감성 메신저 MVP
-
-- **주요 구현:** 카카오톡 TXT 인코딩별 파싱, 발신자 선택, 표현 분석, 과거 기록 검색 기반 AI 응답
-- **계정 기능:** 이메일·JWT 인증 및 카카오·Google·NAVER OAuth 로그인
-- **데이터 보호:** 원본 TXT를 저장하지 않고 메모리에서 처리 후 폐기하며, 계정·인물 데이터 삭제 기능 제공
-- **기술 스택:** `FastAPI` `Python` `JavaScript` `PostgreSQL` `JWT` `OAuth 2.0` `Nginx` `Docker`
-- **Repository:** Private
-
-> 비공개 프로젝트의 상세 코드와 구현 자료는 보안 및 협업 규정을 준수하는 범위에서 면접 시 설명할 수 있습니다.
+- **풀스택 웹 개발** — React·Next.js 화면부터 Spring Boot·FastAPI 서버, PostgreSQL 설계, Docker 배포까지 한 서비스를 처음부터 끝까지 구현합니다.
+- **AI 기능을 서비스로** — LLM 스트리밍 채팅, AI 답변 초안 + 사람 검토 흐름, YOLOv8 기반 진단처럼 AI를 실제 사용자 흐름에 녹여 냅니다.
+- **안정성과 보안** — 세션·CSRF·요청 제한, 외부 API 장애 시 캐시 폴백, 원본 데이터 미저장 설계 등 운영 상황을 먼저 고민합니다.
+- **팀 리드 경험** — 캡스톤 프로젝트 팀장으로 백엔드와 관리자 웹을 맡고, PR 기반으로 기능을 통합했습니다.
 
 ## Tech Stack
 
-### Frontend
+| 분야 | 기술 |
+| --- | --- |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) |
+| **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white) |
+| **Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
+| **AI** | ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square) |
 
-`React` `Next.js` `TypeScript` `JavaScript` `React Native` `Android`
+## Projects at a Glance
 
-### Backend & AI
+| 프로젝트 | 한 줄 소개 | 역할 | 핵심 기술 | 코드 |
+| --- | --- | --- | --- | --- |
+| 🐥 **DuckTack** | AI 주거 하자 진단 + 전문가 연계 | 팀장 · 백엔드 · 관리자 웹 | Spring Boot, React, YOLOv8 | [Repo](https://github.com/DDuckTTack/DuckTack) |
+| 🤖 **Multi-LLM Workspace** | 대학용 멀티 LLM 학습 플랫폼 | 풀스택 | Next.js, FastAPI, Redis | Private |
+| 🩺 **토닥 (Todak)** | 환자·보호자·의료진 헬스케어 | 풀스택 | Spring Boot, React, pgvector | Private |
+| 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 시세 데이터 파이프라인 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/trading-platform-team/auto-trading-platform) |
+| 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 프론트엔드 | React, Spring Boot | Private |
+| 💬 **여운 (YEOUN)** | 대화 말투 분석 AI 메신저 MVP | 풀스택 | FastAPI, OAuth 2.0 | Private |
 
-`Spring Boot` `Java` `FastAPI` `Python` `Flask` `OpenAI API` `Gemini API`
+---
 
-### Database & Infra
+## Main Projects
 
-`PostgreSQL` `Redis` `Kafka` `Docker` `Nginx` `Flyway` `GitHub`
+### 🐥 DuckTack — AI 기반 주거 하자 진단 및 전문가 연계 서비스
 
-## Contact
+`2026.01 ~ 진행 중` · **팀장, 백엔드 및 관리자·제휴업체 웹 개발** · [Repository](https://github.com/DDuckTTack/DuckTack)
 
-- **Email:** [seeunlim29@gmail.com](mailto:seeunlim29@gmail.com)
+- AI 하자 진단 결과를 바탕으로 전문가 예약 → 수리 상태 관리까지 이어지는 흐름 구현
+- 제휴업체 승인, 리뷰 관리 등 관리자·업체용 웹 개발
+- 진단 결과를 정리한 PDF 리포트 자동 생성
+
+`Spring Boot` `React` `React Native` `Flask` `PostgreSQL` `Docker` `YOLOv8` `SAM`
+
+### 🤖 경기대학교 Multi-LLM Workspace — 연구·학습용 AI 플랫폼
+
+학생과 관리자가 여러 LLM을 안전하게 쓰고, 사용량과 비용을 관리하는 서비스 · Private
+
+- GPT·Gemini 선택형 **스트리밍 채팅**, 대화 저장·검색·요약, 문서 첨부, 웹 검색 기반 답변
+- 사용자·공급자·API 키별 **토큰/비용 한도와 사용량 정산**, 학생용 OpenAI 호환 API 키 발급
+- Argon2 비밀번호, HttpOnly 세션, CSRF 검사, **Redis 기반 요청 제한**과 공급자 키 순환
+
+`Next.js` `TypeScript` `FastAPI` `Python` `PostgreSQL` `Redis` `Docker`
+
+### 🩺 토닥 (Todak) — 환자·보호자·의료진 연결 헬스케어 서비스
+
+증상·복약·건강 기록을 함께 관리 · Private
+
+- 환자·보호자 연결, 일일 증상 평가, 복약 일정·이력, 의료진용 환자 조회 및 질문 답변
+- 건강보험심사평가원 데이터로 **약 4만 개 의료기관** 검색과 진료과 조회
+- 환자 질문에 AI 답변 초안을 만들고 **의료진이 검토·수정·승인**하는 흐름 설계
+
+`Spring Boot` `Java` `React` `React Native` `PostgreSQL` `pgvector` `Docker`
+
+### 📈 Auto Trading Platform — 교육용 가상투자·자동매매 플랫폼
+
+**초보자 자동매매 및 가상계좌의 종목·시세 데이터 파이프라인 개선** · [Repository](https://github.com/trading-platform-team/auto-trading-platform)
+
+- 금융위원회 API 기반 코스피·코스닥 종목 조회, 한국투자 과거 분봉 재생, Redis 토큰·캐시 관리
+- **문제 해결:** 가상투자의 키움 API 의존성을 제거하고, API 장애 시 Redis 캐시·기본 종목으로 전환되는 구조 구성
+- **검증:** 코스피·코스닥 **2,771개 종목** 조회, 백엔드 테스트 **139개** 및 Python 린트 통과
+
+`Spring Boot` `FastAPI` `React` `PostgreSQL` `Redis` `Kafka` `Docker`
+
+### 🎪 Festory — 대학 축제 통합 플랫폼
+
+공지, 주점·부스 홍보, 예약, QR 주문, 현장 운영을 연결 · **프론트엔드 화면 및 사용성 개선** · Private
+
+- 사용자·주점 운영자·총학생회·관리자 **역할별 대시보드**, 운영 타이머, 권한별 화면 이동
+- 주점 탐색 → 예약 → 대기·호출 → 테이블 배정 → QR 주문 → 조리·서빙 → 정산까지 전체 운영 흐름
+- Git 브랜치·Pull Request 기반 기능 통합, 웹 빌드 및 Android 실기기 검증
+
+`React` `Spring Boot` `PostgreSQL` `Docker` `Flyway` `Android`
+
+### 💬 여운 (YEOUN) — 감성 AI 메신저 MVP
+
+카카오톡 대화에서 특정 인물의 말투와 표현을 분석해 AI 대화 제공 · Private
+
+- 카카오톡 TXT 인코딩별 파싱, 발신자 선택, 표현 분석, 과거 기록 검색 기반 AI 응답
+- 이메일·JWT 인증 및 카카오·Google·NAVER **OAuth 로그인**
+- 원본 TXT를 저장하지 않고 메모리에서 처리 후 폐기, 계정·인물 데이터 삭제 기능 제공
+
+`FastAPI` `Python` `JavaScript` `PostgreSQL` `JWT` `OAuth 2.0` `Nginx` `Docker`
+
+> 비공개 프로젝트의 상세 코드와 구현 자료는 보안 및 협업 규정을 지키는 범위에서 면접 때 설명드릴 수 있습니다.
+
+---
+
+<div align="center">
+
+📫 **seeunlim29@gmail.com** · ✍️ [imsen.tistory.com](https://imsen.tistory.com/)
+
+</div>
