@@ -30,10 +30,10 @@
 | 프로젝트 | 한 줄 소개 | 역할 | 핵심 기술 | 코드 |
 | --- | --- | --- | --- | --- |
 | 🐥 **DuckTack** | AI 주거 하자 진단 + 전문가 연계 | 팀장 · 백엔드 · 관리자 웹 | Spring Boot, React, YOLOv8 | [Repo](https://github.com/limseeeun/DuckTack-portfolio) |
-| 🤖 **Multi-LLM Workspace** | 대학용 멀티 LLM 학습 플랫폼 | 풀스택 | Next.js, FastAPI, Redis | Private |
-| 🩺 **토닥 (Todak)** | 환자·보호자·의료진 헬스케어 | 풀스택 | Spring Boot, React, pgvector | Private |
+| 🤖 **Multi-LLM Workspace** | 대학용 멀티 LLM 학습 플랫폼 | 풀스택 | Next.js, FastAPI, Redis | [소개](https://github.com/limseeeun/multi-llm-workspace-portfolio) |
+| 🩺 **토닥 (Todak)** | 환자·보호자·의료진 헬스케어 | 풀스택 | Spring Boot, React, pgvector | [소개](https://github.com/limseeeun/todak-portfolio) |
 | 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 백엔드 · 팀 내 최다 커밋 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/limseeeun/auto-trading-platform) |
-| 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 풀스택 | Spring Boot, React, Flyway | Private |
+| 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 풀스택 | Spring Boot, React, Flyway | [소개](https://github.com/limseeeun/festory-portfolio) |
 | 💬 **여운 (YEOUN)** | 대화 말투 분석 AI 메신저 MVP | 풀스택 | FastAPI, OAuth 2.0 | [Repo](https://github.com/limseeeun/yeoun) |
 | 🤝 **팀 매칭 플랫폼** | 공모전 정보 + 대학생 팀 매칭 | 백엔드 | Django REST Framework, JWT | [Repo](https://github.com/limseeeun/backend) |
 
@@ -53,7 +53,7 @@
 
 ### 🤖 경기대학교 Multi-LLM Workspace — 연구·학습용 AI 플랫폼
 
-학생과 관리자가 여러 LLM을 안전하게 쓰고, 사용량과 비용을 관리하는 서비스 · Private
+학생과 관리자가 여러 LLM을 안전하게 쓰고, 사용량과 비용을 관리하는 서비스 · [소개](https://github.com/limseeeun/multi-llm-workspace-portfolio)
 
 - GPT·Gemini 선택형 **스트리밍 채팅**, 대화 저장·검색·요약, 문서 첨부, 웹 검색 기반 답변
 - 사용자·공급자·API 키별 **토큰/비용 한도와 사용량 정산**, 학생용 OpenAI 호환 API 키 발급
@@ -63,7 +63,7 @@
 
 ### 🩺 토닥 (Todak) — 환자·보호자·의료진 연결 헬스케어 서비스
 
-증상·복약·건강 기록을 함께 관리 · Private
+증상·복약·건강 기록을 함께 관리 · [소개](https://github.com/limseeeun/todak-portfolio)
 
 - 환자·보호자 연결, 일일 증상 평가, 복약 일정·이력, 의료진용 환자 조회 및 질문 답변
 - 건강보험심사평가원 데이터로 **약 4만 개 의료기관** 검색과 진료과 조회
@@ -86,7 +86,7 @@
 
 ### 🎪 Festory — 대학 축제 통합 플랫폼
 
-공지, 주점·부스 홍보, 예약, QR 주문, 현장 운영을 연결 · **풀스택 (백엔드 API · DB 설계 · 프론트엔드)** · Private
+공지, 주점·부스 홍보, 예약, QR 주문, 현장 운영을 연결 · **풀스택 (백엔드 API · DB 설계 · 프론트엔드)** · [소개](https://github.com/limseeeun/festory-portfolio)
 
 - **운영 흐름:** 주점 탐색 → 예약 → 대기·호출 → 테이블 배정 → QR 주문 → 조리·서빙 → 정산까지 전체 흐름 구현
 - **백엔드:** 대상별 학교 공지, 캠퍼스 지도 마커·영역, 부스 리뷰 이미지, 테이블 이용 시간 정책, 대표 메뉴 복수 등록, 운영 대시보드 API를 Spring Boot로 설계·구현
@@ -118,7 +118,7 @@
 
 `Python` `Django` `Django REST Framework` `SimpleJWT` `SQLite` `BeautifulSoup` `Selenium`
 
-> 비공개 프로젝트의 상세 코드와 구현 자료는 보안 및 협업 규정을 지키는 범위에서 면접 때 설명드릴 수 있습니다.
+> 토닥·Festory·Multi-LLM은 팀·기관 규정상 코드가 비공개여서, **[소개] 링크에 서비스와 제가 맡은 부분**을 정리했습니다. 상세 구현은 면접에서 설명드릴 수 있습니다.
 
 ---
 
