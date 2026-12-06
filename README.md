@@ -35,7 +35,7 @@
 | 🩺 **토닥 (Todak)** | 환자·보호자·의료진 헬스케어 | 풀스택 | Spring Boot, React, pgvector | Private |
 | 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 시세 데이터 파이프라인 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/trading-platform-team/auto-trading-platform) |
 | 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 프론트엔드 | React, Spring Boot | Private |
-| 💬 **여운 (YEOUN)** | 대화 말투 분석 AI 메신저 MVP | 풀스택 | FastAPI, OAuth 2.0 | Private |
+| 💬 **여운 (YEOUN)** | 대화 말투 분석 AI 메신저 MVP | 풀스택 | FastAPI, OAuth 2.0 | [Repo](https://github.com/limseeeun/yeoun) |
 
 ---
 
@@ -93,7 +93,7 @@
 
 ### 💬 여운 (YEOUN) — 감성 AI 메신저 MVP
 
-카카오톡 대화에서 특정 인물의 말투와 표현을 분석해 AI 대화 제공 · Private
+카카오톡 대화에서 특정 인물의 말투와 표현을 분석해 AI 대화 제공 · [Repository](https://github.com/limseeeun/yeoun)
 
 - 카카오톡 TXT 인코딩별 파싱, 발신자 선택, 표현 분석, 과거 기록 검색 기반 AI 응답
 - 이메일·JWT 인증 및 카카오·Google·NAVER **OAuth 로그인**
