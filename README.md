@@ -73,13 +73,16 @@
 
 ### 📈 Auto Trading Platform — 교육용 가상투자·자동매매 플랫폼
 
-**초보자 자동매매 및 가상계좌의 종목·시세 데이터 파이프라인 개선** · [Repository](https://github.com/limseeeun/auto-trading-platform)
+`2026.11` · **백엔드 · 팀 내 최다 커밋(52개)** · [Repository](https://github.com/limseeeun/auto-trading-platform)
 
-- 금융위원회 API 기반 코스피·코스닥 종목 조회, 한국투자 과거 분봉 재생, Redis 토큰·캐시 관리
-- **문제 해결:** 가상투자의 키움 API 의존성을 제거하고, API 장애 시 Redis 캐시·기본 종목으로 전환되는 구조 구성
-- **검증:** 코스피·코스닥 **2,771개 종목** 조회, 백엔드 테스트 **139개** 및 Python 린트 통과
+- **시세 파이프라인:** 금융위원회 API로 코스피·코스닥 **2,771개 종목** 조회, 한국투자 과거 분봉 재생, Redis 토큰·캐시 관리
+- **문제 해결:** 교육용 기능의 키움 API 의존성을 제거하고, API 장애 시 Redis 캐시·기본 종목으로 전환되는 폴백 구조 구성
+- **타임머신 트레이딩:** 뉴스·공시 자동 수집과 주요 사건 표시, 캔들 차트 전환, 해외주식 직접매매·백테스트 확장
+- **해외주식 가상계좌:** 시세 조회·종목 검색·주문, 환율 반영, 가격 알림과 이상거래 탐지 연동
+- **포트폴리오·사용성:** 기간별 성과 비교, 거래내역 CSV 내보내기, 초보자 쉬운 모드·용어 설명, 다크 테마
+- **검증:** 백엔드 테스트 **139개** 및 Python 린트 통과
 
-`Spring Boot` `FastAPI` `React` `PostgreSQL` `Redis` `Kafka` `Docker`
+`FastAPI` `Python` `React` `PostgreSQL` `Redis` `Kafka` `Docker`
 
 ### 🎪 Festory — 대학 축제 통합 플랫폼
 
