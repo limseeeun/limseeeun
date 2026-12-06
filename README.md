@@ -35,7 +35,7 @@
 | 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 백엔드 · 팀 내 최다 커밋 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/limseeeun/auto-trading-platform) |
 | 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 풀스택 | Spring Boot, React, Flyway | [소개](https://github.com/limseeeun/festory-portfolio) |
 | 💬 **여운 (YEOUN)** | 대화 말투 분석 AI 메신저 MVP | 풀스택 | FastAPI, OAuth 2.0 | [Repo](https://github.com/limseeeun/yeoun) |
-| 🤝 **팀 매칭 플랫폼** | 공모전 정보 + 대학생 팀 매칭 | 백엔드 | Django REST Framework, JWT | [Repo](https://github.com/limseeeun/backend) |
+| 🤝 **팀 매칭 플랫폼** | 공모전 정보 + 대학생 팀 매칭 | 백엔드 | Django REST Framework, JWT | [Repo](https://github.com/limseeeun/uni-team-matching-backend) |
 
 ---
 
@@ -109,7 +109,7 @@
 
 ### 🤝 대학생 대외활동 팀 매칭 플랫폼 — 기초 캡스톤디자인
 
-`2025` · **백엔드 (팀 프로젝트)** · [Repository](https://github.com/limseeeun/backend)
+`2025` · **백엔드 (팀 프로젝트)** · [Repository](https://github.com/limseeeun/uni-team-matching-backend)
 
 - **회원·인증:** 회원가입, JWT 로그인·토큰 갱신, 이메일·아이디 중복 확인 API
 - **공모전:** 올콘 공모전 크롤링·저장, 키워드 기반 대분류·소분류 자동 분류, 목록·상세 API
