@@ -35,7 +35,6 @@
 | 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 백엔드 · 팀 내 최다 커밋 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/limseeeun/auto-trading-platform) |
 | 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 풀스택 | Spring Boot, React, Flyway | [소개](https://github.com/limseeeun/festory-portfolio) |
 | 💬 **여운 (YEOUN)** | 대화 말투 분석 AI 메신저 MVP | 풀스택 | FastAPI, OAuth 2.0 | [Repo](https://github.com/limseeeun/yeoun) |
-| 🤝 **팀 매칭 플랫폼** | 공모전 정보 + 대학생 팀 매칭 | 백엔드 | Django REST Framework, JWT | [Repo](https://github.com/limseeeun/uni-team-matching-backend) |
 
 ---
 
@@ -106,17 +105,6 @@
 - 원본 TXT를 저장하지 않고 메모리에서 처리 후 폐기, 계정·인물 데이터 삭제 기능 제공
 
 `FastAPI` `Python` `JavaScript` `PostgreSQL` `JWT` `OAuth 2.0` `Nginx` `Docker`
-
-### 🤝 대학생 대외활동 팀 매칭 플랫폼 — 기초 캡스톤디자인
-
-`2025` · **백엔드 (팀 프로젝트)** · [Repository](https://github.com/limseeeun/uni-team-matching-backend)
-
-- **회원·인증:** 회원가입, JWT 로그인·토큰 갱신, 이메일·아이디 중복 확인 API
-- **공모전:** 올콘 공모전 크롤링·저장, 키워드 기반 대분류·소분류 자동 분류, 목록·상세 API
-- **팀 매칭:** 대학·사용 언어·관심사 프로필과 검색, 희망 역할·인원을 담은 팀 지원서, 매칭 요청 API
-- **정리:** 팀원 작업을 하나의 저장소로 통합하고, 비밀키 환경변수화·민감 파일 제거로 공개용으로 정리
-
-`Python` `Django` `Django REST Framework` `SimpleJWT` `SQLite` `BeautifulSoup` `Selenium`
 
 > Festory는 코드가 비공개여서 **[소개] 링크**에 제가 맡은 부분을 정리했습니다. 토닥·Multi-LLM은 인턴십 중 진행한 회사 프로젝트로, 보안 규정을 지키는 범위에서 면접 때 설명드릴 수 있습니다.
 
