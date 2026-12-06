@@ -29,7 +29,7 @@
 
 | 프로젝트 | 한 줄 소개 | 역할 | 핵심 기술 | 코드 |
 | --- | --- | --- | --- | --- |
-| 🐥 **DuckTack** | AI 주거 하자 진단 + 전문가 연계 | 팀장 · 백엔드 · 관리자 웹 | Spring Boot, React, YOLOv8 | [Repo](https://github.com/DDuckTTack/DuckTack) |
+| 🐥 **DuckTack** | AI 주거 하자 진단 + 전문가 연계 | 팀장 · 백엔드 · 관리자 웹 | Spring Boot, React, YOLOv8 | [Repo](https://github.com/limseeeun/DuckTack-portfolio) |
 | 🤖 **Multi-LLM Workspace** | 대학용 멀티 LLM 학습 플랫폼 | 풀스택 | Next.js, FastAPI, Redis | Private |
 | 🩺 **토닥 (Todak)** | 환자·보호자·의료진 헬스케어 | 풀스택 | Spring Boot, React, pgvector | Private |
 | 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 시세 데이터 파이프라인 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/trading-platform-team/auto-trading-platform) |
@@ -43,7 +43,7 @@
 
 ### 🐥 DuckTack — AI 기반 주거 하자 진단 및 전문가 연계 서비스
 
-`2026.01 ~ 진행 중` · **팀장, 백엔드 및 관리자·제휴업체 웹 개발** · [Repository](https://github.com/DDuckTTack/DuckTack)
+`2026.01 ~ 진행 중` · **팀장, 백엔드 및 관리자·제휴업체 웹 개발** · [Repository](https://github.com/limseeeun/DuckTack-portfolio)
 
 - AI 하자 진단 결과를 바탕으로 전문가 예약 → 수리 상태 관리까지 이어지는 흐름 구현
 - 제휴업체 승인, 리뷰 관리 등 관리자·업체용 웹 개발
