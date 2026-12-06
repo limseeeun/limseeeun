@@ -32,7 +32,7 @@
 | 🐥 **DuckTack** | AI 주거 하자 진단 + 전문가 연계 | 팀장 · 백엔드 · 관리자 웹 | Spring Boot, React, YOLOv8 | [Repo](https://github.com/limseeeun/DuckTack-portfolio) |
 | 🤖 **Multi-LLM Workspace** | 대학용 멀티 LLM 학습 플랫폼 | 풀스택 | Next.js, FastAPI, Redis | Private |
 | 🩺 **토닥 (Todak)** | 환자·보호자·의료진 헬스케어 | 풀스택 | Spring Boot, React, pgvector | Private |
-| 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 시세 데이터 파이프라인 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/trading-platform-team/auto-trading-platform) |
+| 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 백엔드 · 팀 내 최다 커밋 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/limseeeun/auto-trading-platform) |
 | 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 풀스택 | Spring Boot, React, Flyway | Private |
 | 💬 **여운 (YEOUN)** | 대화 말투 분석 AI 메신저 MVP | 풀스택 | FastAPI, OAuth 2.0 | [Repo](https://github.com/limseeeun/yeoun) |
 | 🤝 **팀 매칭 플랫폼** | 공모전 정보 + 대학생 팀 매칭 | 백엔드 | Django REST Framework, JWT | [Repo](https://github.com/limseeeun/backend) |
@@ -73,7 +73,7 @@
 
 ### 📈 Auto Trading Platform — 교육용 가상투자·자동매매 플랫폼
 
-**초보자 자동매매 및 가상계좌의 종목·시세 데이터 파이프라인 개선** · [Repository](https://github.com/trading-platform-team/auto-trading-platform)
+**초보자 자동매매 및 가상계좌의 종목·시세 데이터 파이프라인 개선** · [Repository](https://github.com/limseeeun/auto-trading-platform)
 
 - 금융위원회 API 기반 코스피·코스닥 종목 조회, 한국투자 과거 분봉 재생, Redis 토큰·캐시 관리
 - **문제 해결:** 가상투자의 키움 API 의존성을 제거하고, API 장애 시 Redis 캐시·기본 종목으로 전환되는 구조 구성
