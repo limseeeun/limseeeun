@@ -34,7 +34,7 @@
 | 🤖 **Multi-LLM Workspace** | 대학용 멀티 LLM 학습 플랫폼 | 풀스택 | Next.js, FastAPI, Redis | Private |
 | 🩺 **토닥 (Todak)** | 환자·보호자·의료진 헬스케어 | 풀스택 | Spring Boot, React, pgvector | Private |
 | 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 시세 데이터 파이프라인 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/trading-platform-team/auto-trading-platform) |
-| 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 프론트엔드 | React, Spring Boot | Private |
+| 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 풀스택 | Spring Boot, React, Flyway | Private |
 | 💬 **여운 (YEOUN)** | 대화 말투 분석 AI 메신저 MVP | 풀스택 | FastAPI, OAuth 2.0 | [Repo](https://github.com/limseeeun/yeoun) |
 
 ---
@@ -83,13 +83,16 @@
 
 ### 🎪 Festory — 대학 축제 통합 플랫폼
 
-공지, 주점·부스 홍보, 예약, QR 주문, 현장 운영을 연결 · **프론트엔드 화면 및 사용성 개선** · Private
+공지, 주점·부스 홍보, 예약, QR 주문, 현장 운영을 연결 · **풀스택 (백엔드 API · DB 설계 · 프론트엔드)** · Private
 
-- 사용자·주점 운영자·총학생회·관리자 **역할별 대시보드**, 운영 타이머, 권한별 화면 이동
-- 주점 탐색 → 예약 → 대기·호출 → 테이블 배정 → QR 주문 → 조리·서빙 → 정산까지 전체 운영 흐름
-- Git 브랜치·Pull Request 기반 기능 통합, 웹 빌드 및 Android 실기기 검증
+- **운영 흐름:** 주점 탐색 → 예약 → 대기·호출 → 테이블 배정 → QR 주문 → 조리·서빙 → 정산까지 전체 흐름 구현
+- **백엔드:** 대상별 학교 공지, 캠퍼스 지도 마커·영역, 부스 리뷰 이미지, 테이블 이용 시간 정책, 대표 메뉴 복수 등록, 운영 대시보드 API를 Spring Boot로 설계·구현
+- **DB:** Flyway 마이그레이션(V17~V21)으로 스키마 확장, 통합 테스트·데모 시드 데이터 작성
+- **프론트엔드:** 정적 화면을 React(Vite)로 전환하고, 사용자·주점 운영자·총학생회·관리자 역할별 대시보드와 운영 타이머 구현
+- **기능 개선:** 예약·번호팅·분실물 기능과 QR 주문 UI 통합
+- **협업:** Git 브랜치와 Pull Request 기반 기능 통합, 웹 빌드 및 Android 실기기 검증
 
-`React` `Spring Boot` `PostgreSQL` `Docker` `Flyway` `Android`
+`Spring Boot` `Java` `React` `PostgreSQL` `Flyway` `Docker` `Android`
 
 ### 💬 여운 (YEOUN) — 감성 AI 메신저 MVP
 
