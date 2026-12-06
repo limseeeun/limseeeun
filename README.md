@@ -50,6 +50,7 @@
 | 2025 | 수원특례시장 표창 — 탄소모니터링 데이터 연동·관리 | 수원특례시 |
 
 **Certifications** · Google Cloud **Professional Machine Learning Engineer** · **ADsP** 데이터분석 준전문가
+
 **Global** · 미국 UC San Diego Qualcomm Institute AI 연수 (2025)
 
 ## Main Projects
