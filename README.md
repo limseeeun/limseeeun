@@ -4,7 +4,7 @@
 
 **기획부터 배포까지, 실제로 쓰이는 웹 서비스를 끝까지 만드는 풀스택 개발자**
 
-[![Email](https://img.shields.io/badge/Email-seeunlim29%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:seeunlim29@gmail.com)
+[![Email](https://img.shields.io/badge/Email-limseeun566%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:limseeun566@gmail.com)
 
 </div>
 
@@ -13,7 +13,7 @@
 - **풀스택 웹 개발** — React·Next.js 화면부터 Spring Boot·FastAPI 서버, PostgreSQL 설계, Docker 배포까지 한 서비스를 처음부터 끝까지 구현합니다.
 - **AI 기능을 서비스로** — LLM 스트리밍 채팅, AI 답변 초안 + 사람 검토 흐름, YOLOv8 기반 진단처럼 AI를 실제 사용자 흐름에 녹여 냅니다.
 - **안정성과 보안** — 세션·CSRF·요청 제한, 외부 API 장애 시 캐시 폴백, 원본 데이터 미저장 설계 등 운영 상황을 먼저 고민합니다.
-- **팀 리드 경험** — 캡스톤 프로젝트 팀장으로 백엔드와 관리자 웹을 맡고, PR 기반으로 기능을 통합했습니다.
+- **팀 리드 경험** — 캡스톤 프로젝트 팀장으로 백엔드와 관리자 웹을 맡아 **산학협력 캡스톤디자인 경진대회 대상**을 받았고, 같은 주제로 **제1저자 논문 우수논문상**을 수상했습니다.
 
 ## Tech Stack
 
@@ -29,21 +29,36 @@
 
 | 프로젝트 | 한 줄 소개 | 역할 | 핵심 기술 | 코드 |
 | --- | --- | --- | --- | --- |
-| 🐥 **DuckTack** | AI 주거 하자 진단 + 전문가 연계 | 팀장 · 백엔드 · 관리자 웹 | Spring Boot, React, YOLOv8 | [Repo](https://github.com/limseeeun/DuckTack-portfolio) |
+| 🐥 **DuckTack** 🏆 | AI 주거 하자 진단 + 전문가 연계 | 팀장 · 백엔드 · 관리자 웹 | Spring Boot, React, YOLOv8 | [Repo](https://github.com/limseeeun/DuckTack-portfolio) |
 | 🤖 **Multi-LLM Workspace** | 대학용 멀티 LLM 학습 플랫폼 | 풀스택 | Next.js, FastAPI, Redis | Private |
 | 🩺 **토닥 (Todak)** | 환자·보호자·의료진 헬스케어 | 풀스택 | Spring Boot, React, pgvector | Private |
-| 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 백엔드 · 팀 내 최다 커밋 | Spring Boot, FastAPI, Kafka | [Repo](https://github.com/limseeeun/auto-trading-platform) |
+| 📈 **Auto Trading Platform** | 교육용 가상투자·자동매매 | 백엔드 · 팀 내 최다 커밋 | FastAPI, React, Kafka | [Repo](https://github.com/limseeeun/auto-trading-platform) |
 | 🎪 **Festory** | 대학 축제 예약·QR 주문 플랫폼 | 풀스택 | Spring Boot, React, Flyway | [소개](https://github.com/limseeeun/festory-portfolio) |
 | 💬 **여운 (YEOUN)** | 대화 말투 분석 AI 메신저 MVP | 풀스택 | FastAPI, OAuth 2.0 | [Repo](https://github.com/limseeeun/yeoun) |
 
 ---
 
+## Awards & Research
+
+| 연도 | 내용 | 주관 |
+| --- | --- | --- |
+| 2026 | 🏆 **산학협력 캡스톤디자인 경진대회 대상** — AI 주거 하자 진단 서비스 '뚝딱' | 경기대학교 SW중심대학사업단 |
+| 2026 | 📄 **대학생 논문경진대회 우수논문상** — 「인공지능 기반 주거 문제 진단 및 수리 의사결정 지원 서비스」 제1저자 | 한국정보기술학회 |
+| 2026 | **AI-Powered SW상상기업 경진대회 장려상** — '뚝딱' 팀장 | 경기대학교 SW중심대학사업단 |
+| 2026 | **경기도경제과학진흥원장상** — SW미래채움 연합 경진대회 고등학생 팀 멘토 | 경기도경제과학진흥원 |
+| 2026 | 자랑스러운 경기인 대상 · 총동문회 우수상 · SW 봉사단 학장상 | 경기대학교 |
+| 2025 | 수원특례시장 표창 — 탄소모니터링 데이터 연동·관리 | 수원특례시 |
+
+**Certifications** · Google Cloud **Professional Machine Learning Engineer** · **ADsP** 데이터분석 준전문가
+**Global** · 미국 UC San Diego Qualcomm Institute AI 연수 (2025)
+
 ## Main Projects
 
 ### 🐥 DuckTack — AI 기반 주거 하자 진단 및 전문가 연계 서비스
 
-`2026.01 ~ 진행 중` · **팀장, 백엔드 및 관리자·제휴업체 웹 개발** · [Repository](https://github.com/limseeeun/DuckTack-portfolio)
+`2026.03 ~ 진행 중` · **팀장, 백엔드 및 관리자·제휴업체 웹 개발** · [Repository](https://github.com/limseeeun/DuckTack-portfolio)
 
+- 🏆 **2026 산학협력 캡스톤디자인 경진대회 대상** · **AI-Powered SW상상기업 경진대회 장려상** · 한국정보기술학회 **우수논문상**(제1저자)
 - AI 하자 진단 결과를 바탕으로 전문가 예약 → 수리 상태 관리까지 이어지는 흐름 구현
 - 제휴업체 승인, 리뷰 관리 등 관리자·업체용 웹 개발
 - 진단 결과를 정리한 PDF 리포트 자동 생성
@@ -112,6 +127,6 @@
 
 <div align="center">
 
-📫 **seeunlim29@gmail.com** · ✍️ [imsen.tistory.com](https://imsen.tistory.com/)
+📫 **limseeun566@gmail.com** · ✍️ [imsen.tistory.com](https://imsen.tistory.com/)
 
 </div>
