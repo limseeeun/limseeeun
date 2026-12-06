@@ -5,7 +5,6 @@
 **기획부터 배포까지, 실제로 쓰이는 웹 서비스를 끝까지 만드는 풀스택 개발자**
 
 [![Email](https://img.shields.io/badge/Email-seeunlim29%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:seeunlim29@gmail.com)
-[![Blog](https://img.shields.io/badge/Blog-imsen.tistory.com-000000?style=flat-square&logo=tistory&logoColor=white)](https://imsen.tistory.com/)
 
 </div>
 
